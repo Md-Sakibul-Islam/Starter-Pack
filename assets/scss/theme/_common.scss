@@ -1,0 +1,100 @@
+@use '../utils/' as *;
+
+.w-img {
+	& img {
+		width: 100%;
+	}
+}
+
+.m-img {
+	& img {
+		max-width: 100%;
+	}
+}
+
+img {
+	max-width: 100%;
+}
+
+.fix {
+	overflow: hidden
+}
+
+.clear {
+	clear: both;
+}
+
+.z-index-1 {
+	z-index: 1;
+}
+
+.z-index-2 {
+	z-index: 2;
+}
+
+.z-index-3 {
+	z-index: 3;
+}
+
+.z-index-11 {
+	z-index: 11;
+}
+
+.overflow-y-visible {
+	overflow-x: hidden;
+	overflow-y: visible;
+}
+
+.overflow-x-visible {
+	overflow-x: visible;
+	overflow-y: hidden;
+}
+
+.p-relative {
+	position: relative;
+}
+
+.p-absolute {
+	position: absolute;
+}
+
+.uppercase {
+	text-transform: uppercase;
+}
+
+.capitalize {
+	text-transform: capitalize;
+}
+
+.ts-text-center {
+	text-align: center;
+}
+
+.ts-text-start {
+	text-align: start;
+}
+
+.ts-text-end {
+	text-align: end;
+}
+
+.ts-blue-bg {
+	background: var(--blue-color);
+}
+
+.ts-black-bg {
+	background: var(--black-color);
+}
+
+// infinity slider class 
+.ts-slide-transition {
+	//this class need to add swiper-wrapper html div
+	transition-timing-function: linear !important;
+	-webkit-transition-timing-function: linear !important;
+}
+
+.ts-brand-slide {
+	// this class need to add swiper-slide html div
+	width: auto;
+	display: inline-block;
+}
